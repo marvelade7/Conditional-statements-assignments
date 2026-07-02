@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section {
+            margin: 100px 200px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            justify-content: center;
+            align-items: start;
+        }
+
+        .div {
+            border: 1px solid;
+            border-radius: 10px;
+            padding: 20px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        button {
+            /* margin-top: 10px; */
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="div">
+            <input type="number" placeholder="Enter temprature" id="temperature">
+            <div id="result"></div>
+            <button onclick="checkTemp()">Check</button>
+        </div>
+
+        <div class="div">
+            <input type="text" placeholder="Enter your name" id="Name">
+            <div id="nameResult"></div>
+            <button onclick="checkName()">Check Name</button>
+        </div>
+
+        <div class="div">
+            <input type="number" placeholder="Number of items" id="numOfItems">
+            <div id="discountResult"></div>
+            <button onclick="discountCheck()">Check Discount</button>
+        </div>
+        
+        <div class="div">
+            <input type="number" placeholder="Total purchase amount" id="purchaseAmount">
+            <div id="showInfo"></div>
+            <button onclick="checkDiscount()">Check Discount</button>
+        </div>
+
+        <div class="div">
+            <input type="number" placeholder="What's your luggage weight (kg)" id="luggageWeight">
+            <div id="weightInfo"></div>
+            <button onclick="checkWeight()">Check</button>
+        </div>
+
+        <div class="div">
+            <input type="email" placeholder="OAU student email address" id="studentMail">
+            <div id="emailInfo"></div>
+            <button onclick="checkEmail()">Check Email</button>
+        </div>
+
+        <div class="div">
+            <input type="Player Username" id="username">
+            <div id="playerInfo"></div>
+            <button onclick="checkUsername()">Check Username</button>
+        </div>
+        
+                <div class="div">
+                    <input type="text" placeholder="Whast's your course" id="course">
+                    <input type="number" placeholder="Jamb Score" id="jambScore">
+                    <div id="eligibility"></div>
+                    <button onclick="eliCheck()">Check Eligibility</button>
+                </div>
+
+        <div class="div">
+            <textarea name="" id="studentEssay" cols="30" rows="10"></textarea>
+            <div id="essayInfo"></div>
+            <button onclick="checkEssay()">Check</button>
+        </div>
+    </section>
+</body>
+<script src="script.js"></script>
+
+</html>
